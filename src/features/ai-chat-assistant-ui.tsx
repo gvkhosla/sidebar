@@ -2,7 +2,6 @@ import React, { useState, useEffect } from "react"
 import "~/style.css"
 
 import { Thread } from "~/lib/components/assistant-ui/thread"
-import { AIPexRuntimeProvider } from "~/lib/components/assistant-ui/runtime-provider"
 import { useTranslation, useLanguageChanger } from "~/lib/i18n/hooks"
 import type { Language } from "~/lib/i18n/types"
 
@@ -104,9 +103,7 @@ const AIChatSidebarAssistantUI = () => {
       
       {/* Main chat interface - always visible */}
       <div className="flex-1 min-h-0 flex flex-col">
-        <AIPexRuntimeProvider>
-          <Thread />
-        </AIPexRuntimeProvider>
+        <Thread />
       </div>
 
       {/* Settings Modal - floating overlay */}
